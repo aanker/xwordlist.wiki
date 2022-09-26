@@ -1,3 +1,5 @@
+Below are recipes for downloading various types of text and links from different sites. Paste the options in each section into your `wordfab.conf` configuration file, update the URLs for the specifics of what you are trying to parse and run `wordfab`.
+
 ## [SongLyrics](http://songlyrics.com)
 
 ### To get list of URLS of songs by an artist
