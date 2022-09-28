@@ -1,8 +1,8 @@
 This is where we’ll post web sites with potentially interesting information for building word lists.
 
-## [Song Lists and Lyrics](https://github.com/aanker/wordfab/wiki/Song-Lists-and-Lyrics)
+## [Song Lists and Lyrics](https://github.com/aanker/wordfab/blob/main/docs/song_list_and_lyric_sites.md)
 
-* [SongLyrics](https://github.com/aanker/wordfab/wiki/Song-Lists-and-Lyrics#songlyrics)
+* [SongLyrics](https://github.com/aanker/wordfab/blob/main/docs/song_list_and_lyric_sites.md#songlyrics)
 * [LyricsFreak]
 
 ## Legal Disclaimer
