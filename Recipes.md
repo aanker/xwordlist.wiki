@@ -3,7 +3,7 @@ This is where we’ll post web sites with potentially interesting information fo
 ## [Song Lists and Lyrics](https://github.com/aanker/wordfab/blob/main/docs/song_list_and_lyric_sites.md)
 
 * [SongLyrics](https://github.com/aanker/wordfab/blob/main/docs/song_list_and_lyric_sites.md#songlyrics)
-* [LyricsFreak]
+* [LyricsFreak](https://github.com/aanker/wordfab/blob/main/docs/song_list_and_lyric_sites.md#lyricsfreak)
 
 ## Legal Disclaimer
 
